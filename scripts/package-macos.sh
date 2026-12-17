@@ -84,6 +84,7 @@ for entry in "${PLUGINS[@]}"; do
     --identifier "com.raremusic.$pid" \
     --version "0.1.0" \
     --install-location "/" \
+    --min-os-version "12.0" \
     --compression latest \
     "$comp_pkg"
 
