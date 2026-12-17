@@ -1,0 +1,35 @@
+name: Package Rare Music Installers (Windows + macOS)
+
+on:
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  package-windows:
+    name: Package Windows Installers (Inno Setup)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Windows per-plugin installers + Rare-Bundle-Setup.exe
+        shell: pwsh
+        run: ./scripts/package-windows.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rare-installers-Windows
+          path: dist-installers-windows/
+
+  package-macos:
+    name: Package macOS Per-Plugin Installers (.pkg)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build macOS per-plugin .pkg installers
+        shell: bash
+        run: |
+          chmod +x scripts/package-macos.sh
+          ./scripts/package-macos.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rare-installers-macOS
+          path: dist-installers-macos/
