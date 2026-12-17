@@ -1,0 +1,14 @@
+{
+  "downloadUrl": "https://raremusic.net/plugins/",
+  "plugins": {
+    "rare-meter": "0.1.0",
+    "rare-vinyl": "0.1.0",
+    "rare-tape": "0.1.0",
+    "rare-crunch": "0.1.0",
+    "rare-stop": "0.1.0",
+    "rare-duck": "0.1.0",
+    "rare-drive": "0.1.0",
+    "rare-eq": "0.1.0",
+    "rare-wobble": "0.1.0"
+  }
+}
