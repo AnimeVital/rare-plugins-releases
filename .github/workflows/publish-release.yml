@@ -1,0 +1,100 @@
+name: Publish GitHub Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v0.3.0)"
+        required: true
+        default: "v0.3.0"
+      source_repo:
+        description: "Source repo containing the Rare-Bundle.pkg artifact"
+        required: true
+        default: "AnimeVital/Plugin-Creation"
+      source_run_id:
+        description: "Completed GitHub Actions run ID in source_repo"
+        required: true
+        default: "50855978241"
+
+permissions:
+  contents: write
+
+jobs:
+  publish-release:
+    name: Create GitHub Release & Upload Assets
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout rare-plugins-releases (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download Rare-Bundle.pkg from Plugin-Creation run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/rare-mac-installers
+          gh run download "${{ inputs.source_run_id }}" \
+            --repo "${{ inputs.source_repo }}" \
+            --name rare-installers-macOS \
+            --dir /tmp/rare-mac-installers
+          ls -lh /tmp/rare-mac-installers/Rare-Bundle.pkg
+
+      - name: Publish GitHub Release with all 22 assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          ASSETS=(
+            /tmp/rare-mac-installers/Rare-Bundle.pkg
+            rare-bundle/Rare-Bundle-Setup.exe
+            rare-bundle/Rare-Updater.exe
+            rare-bundle/Rare-Updater-macOS-Universal.zip
+            rare-meter/Rare-Meter-Setup.exe
+            rare-meter/Rare-Meter-macOS.pkg
+            rare-vinyl/Rare-Vinyl-Setup.exe
+            rare-vinyl/Rare-Vinyl-macOS.pkg
+            rare-tape/Rare-Tape-Setup.exe
+            rare-tape/Rare-Tape-macOS.pkg
+            rare-crunch/Rare-Crunch-Setup.exe
+            rare-crunch/Rare-Crunch-macOS.pkg
+            rare-stop/Rare-Stop-Setup.exe
+            rare-stop/Rare-Stop-macOS.pkg
+            rare-duck/Rare-Duck-Setup.exe
+            rare-duck/Rare-Duck-macOS.pkg
+            rare-drive/Rare-Drive-Setup.exe
+            rare-drive/Rare-Drive-macOS.pkg
+            rare-eq/Rare-EQ-Setup.exe
+            rare-eq/Rare-EQ-macOS.pkg
+            rare-wobble/Rare-Wobble-Setup.exe
+            rare-wobble/Rare-Wobble-macOS.pkg
+          )
+
+          echo "Verifying ${#ASSETS[@]} release assets exist:"
+          for f in "${ASSETS[@]}"; do
+            test -f "$f"
+          done
+
+          NOTES=$(cat <<'EOF'
+          The Rare Rack vector UI overhaul (Matte-Black & Studio Cream shells, animated OLED displays) + standalone Rare Updater.
+
+          ### Included Assets
+          - **Full Suite Installers:** `Rare-Bundle-Setup.exe` (Windows) & `Rare-Bundle.pkg` (macOS Universal)
+          - **Standalone Updater:** `Rare-Updater.exe` (Windows) & `Rare-Updater-macOS-Universal.zip` (macOS Universal)
+          - **Individual Plugin Installers (Windows & macOS):** Rare Meter, Rare Vinyl, Rare Tape, Rare Crunch, Rare Stop, Rare Duck, Rare Drive, Rare EQ, and Rare Wobble
+          EOF
+          )
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists — uploading assets with --clobber..."
+            gh release upload "$TAG" --clobber "${ASSETS[@]}"
+            gh release edit "$TAG" --latest --title "Rare Music Plugins ${TAG}" --notes "$NOTES"
+          else
+            echo "Creating release $TAG (--latest)..."
+            gh release create "$TAG" \
+              --target main \
+              --latest \
+              --title "Rare Music Plugins ${TAG}" \
+              --notes "$NOTES" \
+              "${ASSETS[@]}"
+          fi
