@@ -1,14 +1,118 @@
 {
   "downloadUrl": "https://raremusic.net/plugins/",
+  "version": "0.3.0",
+  "bundle": {
+    "version": "0.3.0",
+    "changelog": "The Rare Rack vector UI overhaul (Matte-Black & Studio Cream shells, animated OLED displays) + standalone Rare Updater.",
+    "sha256": "",
+    "bundle_win_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Bundle-Setup.exe",
+    "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Bundle.pkg"
+  },
   "plugins": {
-    "rare-meter": "0.1.0",
-    "rare-vinyl": "0.1.0",
-    "rare-tape": "0.1.0",
-    "rare-crunch": "0.1.0",
-    "rare-stop": "0.1.0",
-    "rare-duck": "0.1.0",
-    "rare-drive": "0.1.0",
-    "rare-eq": "0.1.0",
-    "rare-wobble": "0.1.0"
+    "rare-meter": {
+      "version": "0.3.0",
+      "changelog": "RM-01 Rare Rack header, Cyan #38BDF8 accent, Matte-Black / Studio Cream shell toggle, and Rare Updater integration.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Meter-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Meter-macOS.pkg"
+    },
+    "rare-vinyl": {
+      "version": "0.3.0",
+      "changelog": "RM-02 Rare Rack UI: spinning 7\" yellow-label platter, tonearm, crackle sparks & nodding crate-digger sprite.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Vinyl-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Vinyl-macOS.pkg"
+    },
+    "rare-tape": {
+      "version": "0.3.0",
+      "changelog": "RM-03 Rare Rack UI: dual spinning cassette reels, live flutter trace & segmented LED VU bar.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Tape-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Tape-macOS.pkg"
+    },
+    "rare-crunch": {
+      "version": "0.3.0",
+      "changelog": "RM-04 Rare Rack UI: Acid Lime retro staircase oscilloscope & bit-depth reactive chomp sprite.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Crunch-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Crunch-macOS.pkg"
+    },
+    "rare-stop": {
+      "version": "0.3.0",
+      "changelog": "RM-05 Rare Rack UI: giant Arcade Red STOP plunger button & skidding pixel cassette throwing sparks.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Stop-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Stop-macOS.pkg"
+    },
+    "rare-duck": {
+      "version": "0.3.0",
+      "changelog": "RM-06 Rare Rack UI: Neon Mint ducking curve & real-time crouching yellow pixel duck.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Duck-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Duck-macOS.pkg"
+    },
+    "rare-drive": {
+      "version": "0.3.0",
+      "changelog": "RM-07 Rare Rack UI: Hot Amber tube/clipper transfer curve & glowing pixel flame heat meter.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Drive-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Drive-macOS.pkg"
+    },
+    "rare-eq": {
+      "version": "0.3.0",
+      "changelog": "RM-08 Rare Rack UI: draggable spectrum analyzer framed in recessed OLED bezel with Electric Purple accent.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-EQ-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-EQ-macOS.pkg"
+    },
+    "rare-wobble": {
+      "version": "0.3.0",
+      "changelog": "RM-09 Rare Rack UI: Teal animated LFO trace & bobbing pixel wobble sprite.",
+      "sha256": "",
+      "win_setup_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Wobble-Setup.exe",
+      "mac_pkg_url": "https://github.com/AnimeVital/rare-plugins-releases/releases/latest/download/Rare-Wobble-macOS.pkg"
+    }
+  },
+  "sha256": {
+    "rare-bundle/Rare-Bundle-Setup.exe": "905ca7894417e59b8e3a87c27378e62b3e911dc0629ed77ad34585b98a4acc41",
+    "rare-bundle/Rare-Bundle.pkg": "aebdc8de42f160eef1d1d7fe69b8b00149a38b73658eda051054eebdf2f9f4ec",
+    "rare-bundle/Rare-Updater-macOS-Universal.zip": "7192b8b8e68ada8b5834f374e7fbc3b4d721714a3b63ca0e328f7d60ee5cfc7f",
+    "rare-bundle/Rare-Updater.exe": "fc5ef4c84d4de6f7ed6f4d2d1fde3e1c54e111f2f269f00281676480a7aa5c3c",
+    "rare-crunch/Rare-Crunch-Setup.exe": "2a2186e498ed4441c742355d434b05fef69492df6b7b888550227de4c6720bbf",
+    "rare-crunch/Rare-Crunch-Windows-x64.zip": "bbd0f68608cf4fd5f76e0f3c63cf66afeee13125a4f85a6c9455e06977de1c49",
+    "rare-crunch/Rare-Crunch-macOS-Universal.zip": "6d6367be683da70eb8ae724ac9db0b0b1142e5fd43251548e68bca77c5f4519d",
+    "rare-crunch/Rare-Crunch-macOS.pkg": "d61d85f350bb528a48bbc466ef645dd650aa3c09cdfc7c0ef833824c007f6f10",
+    "rare-drive/Rare-Drive-Setup.exe": "27e7beb8543110a011dd9caa884afce20f345fb080fa2a0c744ef9887a75df5c",
+    "rare-drive/Rare-Drive-Windows-x64.zip": "1161c3a55c431abc48c39ced1dc5cdd011766597afdad1d6c8ac991c133d2bf9",
+    "rare-drive/Rare-Drive-macOS-Universal.zip": "7dd278516719a803234cf29e08078d6e41d56c8ca2c8568c795dd93c5a1961fb",
+    "rare-drive/Rare-Drive-macOS.pkg": "2a378a75035920e22383376b3582f88daf25e7c8d1e7e9fc70067e98b9dc57e6",
+    "rare-duck/Rare-Duck-Setup.exe": "611c3fb752829d3a266327bce5a800cbd1c19b2fd20fc9540ef61a5f9df7b118",
+    "rare-duck/Rare-Duck-Windows-x64.zip": "e1b94fe00195537617623eb156e71cdb2ebc4f44cdffe1ba17c3cfe553185e80",
+    "rare-duck/Rare-Duck-macOS-Universal.zip": "2105d91419be8516d9319006284860cd7af1e0d613020fba5241358d95af9adc",
+    "rare-duck/Rare-Duck-macOS.pkg": "00b150d01248ae9fe1026dddd44fd4ee9675a952033a4997072da1b8f34cc81b",
+    "rare-eq/Rare-EQ-Setup.exe": "3669f0a1d84e367994d8496d8dcc5ad25f807a60858541d8efa746311c671177",
+    "rare-eq/Rare-EQ-Windows-x64.zip": "d2dcd2550b10e802ccb49b907097a40b7c81bd5e5759918c033dc1af57a706a2",
+    "rare-eq/Rare-EQ-macOS-Universal.zip": "54355eef76f0d5a27e19a0ac263719dc2f302d06d75e6899184750436ea9889b",
+    "rare-eq/Rare-EQ-macOS.pkg": "a758393e8e604bf62d491b59d63387bddffe8597605afea7438eca3b907478fd",
+    "rare-meter/Rare-Meter-Setup.exe": "e936657d03849ecf40c26f9a1a110a5836c702901eee3ca6b75ea06674264b60",
+    "rare-meter/Rare-Meter-Windows-x64.zip": "2a99635a4fd2d7a6fb4722c51fdcc2478ebcb1f3d48f2aad4cac20a75b4bde1a",
+    "rare-meter/Rare-Meter-macOS-Universal.zip": "6db5f37f01e500e7e8af76024bb3f67bf170d18ee4775a2db7650a602cbfd7b4",
+    "rare-meter/Rare-Meter-macOS.pkg": "db32c8e18bd83ff1f17f21813b5c5a1da8033af5f3116327894069f69a1e707f",
+    "rare-stop/Rare-Stop-Setup.exe": "d7643f3e0c5139a1f438b59a1d4670901f2f9a31ab9965c7b05cf8f264cea828",
+    "rare-stop/Rare-Stop-Windows-x64.zip": "a6a6e4d680132cb87bfb7ee3fcc075b942ee46cb6befa65119eccf84710b4403",
+    "rare-stop/Rare-Stop-macOS-Universal.zip": "e66a03d153d36c70faf0ff91827b041da34b45beed44b9cd0d33d714076c12be",
+    "rare-stop/Rare-Stop-macOS.pkg": "1ad7b3de620d184433ba6928236262504e2c8d5a4a5ecbc0f93a62774a1cb70d",
+    "rare-tape/Rare-Tape-Setup.exe": "e9a3c0975d11b7b2726715c552823df4fb71fb0fedd60a7a141f732b0f603a4b",
+    "rare-tape/Rare-Tape-Windows-x64.zip": "50bcbb579008578adb3f64073bc46653100c8829f2e8dc774e80db1204bfdb29",
+    "rare-tape/Rare-Tape-macOS-Universal.zip": "c2649897f48f2d4d496ed053a959c5eef9822700c9575e2cf622669d06be44b8",
+    "rare-tape/Rare-Tape-macOS.pkg": "d63d521748c37a6b700376d74514da820e85c28215131d8fbe2507251b6eb1af",
+    "rare-vinyl/Rare-Vinyl-Setup.exe": "a935d5bd4e4e5602bb682848aab40c750cbc389046fb8e6e59eabcae180ba46e",
+    "rare-vinyl/Rare-Vinyl-Windows-x64.zip": "8a49073ce5e6202fb078c642a611dcdf07590578531ea2fa64d10e4a5785c940",
+    "rare-vinyl/Rare-Vinyl-macOS-Universal.zip": "a85aa29ecbe48bf235129cff7bfd0732d9a9f4fda8d14f614cadbd2b58be5f2b",
+    "rare-vinyl/Rare-Vinyl-macOS.pkg": "259ed9ab575aa558cedc838229873c75854fc2143dfaecacba998d5c19de764c",
+    "rare-wobble/Rare-Wobble-Setup.exe": "c2338578e8b3e5f2dfd12a6101a22431f5633643d1a7f2215dba462ca4c627bd",
+    "rare-wobble/Rare-Wobble-Windows-x64.zip": "586af81f138345150d50d5ce294fc6a916b46fc4eecce9d49adda1c98807caa6",
+    "rare-wobble/Rare-Wobble-macOS-Universal.zip": "207f2a35ecd2058cfa898a8e3b5a827670951ad059fa216a898aba39c92d7b92",
+    "rare-wobble/Rare-Wobble-macOS.pkg": "25804bb965dd6ac04368f22f635b91f45e9ba86db3ac0065989e6243c0d4ddbd"
   }
 }
